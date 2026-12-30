@@ -1,0 +1,4 @@
+*.csv
+!samples/*.csv
+.env
+__pycache__/
